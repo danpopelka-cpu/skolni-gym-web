@@ -1,0 +1,13 @@
+{
+  "name": "workspace-preview",
+  "version": "0.0.0",
+  "private": true,
+  "main": "main.tsx",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zustand": "5.1.0",
+    "@tailwindcss/browser": "4.3.5",
+    "lucide-react": "1.90.0"
+  }
+}
